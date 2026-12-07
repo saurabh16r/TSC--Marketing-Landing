@@ -304,6 +304,13 @@ a:hover,button:hover{filter:brightness(.92)}
 .form-help{margin:0;color:#784F2F;font-size:12px;text-align:center}
 #formStatus{margin:0;color:#784F2F;font-size:13px;text-align:center;min-height:1.4em}
 @media(max-width:600px){.enquiry-actions{grid-template-columns:1fr}.form-tabs{grid-template-columns:repeat(2,minmax(0,1fr))!important}.form-tabs button{min-width:0;padding:10px 6px;white-space:normal}}
+#products{background-image:radial-gradient(rgba(120,79,47,.09) .7px,transparent .7px);background-size:18px 18px}
+#products>div>div[style*="repeat(auto-fill"]>div{position:relative}
+#products>div>div[style*="repeat(auto-fill"]>div:after{position:absolute;top:7px;right:7px;width:13px;height:13px;border-top:1px solid rgba(181,113,62,.55);border-right:1px solid rgba(181,113,62,.55);content:"";pointer-events:none}
+.heritage-footer{position:relative;border-top:1px solid #D9B18A}
+.heritage-footer:before{position:absolute;top:-2px;right:0;left:0;height:22px;background:url("Asset/godna-border.svg") repeat-x center/160px 28px;content:"";pointer-events:none}
+.heritage-footer>div{padding-top:38px!important}
+.heritage-footer b,.heritage-footer a{color:#784F2F!important}
 </style>
 </head>
 <body>
@@ -569,7 +576,7 @@ a:hover,button:hover{filter:brightness(.92)}
         <span style="font-size: 13px; color: #784F2F;">The Sweet Chapter · Distributor enquiry</span>
       </div>
     </div>
-  </div></div><div style="padding: 56px 20px;">
+  </div></div><tsc-heritage-section></tsc-heritage-section><div style="padding: 56px 20px;">
   <div style="max-width: 1120px; margin: 0px auto; display: flex; flex-wrap: wrap; gap: 22px;">
     <div id="logo" style="flex: 1 1 400px; min-width: 0px; background: #FDF5EC; border: 1.5px solid #E6B464; border-radius: 22px; padding: 32px; box-shadow: rgba(120, 79, 47, 0.1) 0px 6px 24px; display: flex; flex-direction: column; gap: 12px;">
       <div style="font-size: 12px; letter-spacing: 0.28em; text-transform: uppercase; color: #784F2F; font-weight: 600;">Bulk gifting</div>
@@ -701,7 +708,7 @@ a:hover,button:hover{filter:brightness(.92)}
   <div style="display: flex; flex-wrap: wrap; gap: 12px; justify-content: center;">
     <a href="#form" style="background: #B5713E; color: #FDF5EC; border-radius: 999px; padding: 15px 28px; font-weight: 600; text-decoration: none;">FREE Sample Mangaiye</a>
     <a href="#form" style="background: #3F6B50; color: #FDF5EC; border-radius: 999px; padding: 15px 28px; font-weight: 600; text-decoration: none;">WhatsApp karein</a>
-  </div></div><div style="background: #F5E8D8; color: #784F2F; font-size: 13px; padding: 30px 20px;">
+  </div></div><div class="heritage-footer" style="background: #F5E8D8; color: #784F2F; font-size: 13px; padding: 30px 20px;">
   <div style="max-width: 1120px; margin: 0px auto; display: flex; flex-wrap: wrap; justify-content: space-between; gap: 12px;">
     <div style="display: flex; align-items: center; gap: 14px;">
        <img src="Asset/The Sweet Chapters Golden Emblem.png" alt="" aria-hidden="true" style="display: block; width: 84px; height: 56px; object-fit: cover; border-radius: 6px;">
@@ -951,4 +958,5 @@ a:hover,button:hover{filter:brightness(.92)}
   );
 })();
 </script>
+<script src="heritage-section.js"></script>
 </body></html>
